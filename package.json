@@ -1,20 +1,15 @@
 {
-  "name": "game-server",
+  "name": "nlp-parser-server",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "express": "^4.19.2",
-    "bcryptjs": "^2.4.3",
-    "better-sqlite3": "^11.3.0"
-  }
-}
-    "express-rate-limit": "^7.4.0",
-    "helmet": "^7.1.0"
-  }
-},
-    "helmet": "^7.1.0"
+    "cors": "^2.8.5"
   }
 }
